@@ -1,0 +1,29 @@
+.contenedor-encabezado {
+  border: 1.5px solid #C3D4DB;
+  background-color: #033B46;
+  border-radius: 10px;
+  padding: 0.1em;
+  margin: 0.1em;
+  text-align: center;
+  font-family: 'Montserrat';
+  color: white;
+}
+.encabezado-mt {
+  margin-top: 2.5em; /* separación superior */
+}
+
+.h2-clean {
+  display: block;
+  font-size: 1.5em;
+  font-weight: bold;
+  margin: 0;
+  line-height: normal;
+  unicode-bidi: isolate;
+}
+
+.h3-clean {
+  font-size: 1.17em;
+  font-weight: bold;
+  margin: 0;
+  line-height: normal;
+}
